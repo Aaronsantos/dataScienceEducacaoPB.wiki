@@ -2,7 +2,7 @@ O projeto tem como objetivo aplicar métodos de mineração de dados a fim de de
 
 
 ## Documentos:
-- Formulação do problema
+- [Formulação do problema](https://github.com/Aaronsantos/dataScienceEducacaoPB/wiki/Formula%C3%A7%C3%A3o-do-problema)
 - Justificativa
 - Fundamentação teórica
 - Objetivos
